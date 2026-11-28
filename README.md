@@ -173,6 +173,8 @@ This ensures that the application remains accessible for evaluation even if the 
 
 ## Author
 
-**Javohn Lawrence | 2201013796**
+| Name | Student ID |
+|---|---|
+| Javohn Lawrence | 2201013796 |
 
 
