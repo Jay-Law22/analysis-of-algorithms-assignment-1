@@ -7,3 +7,5 @@ This allowed me to reuse an existing foundation while focusing on implementing a
 GitHub Repository: https://github.com/Jay-Law22/analysis-of-algorithms-assignment-1
 
 Live Website: https://analysis-of-algorithms-assignment-1.netlify.app/
+
+The Zip file for the project will also be attached
